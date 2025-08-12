@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Matrix - Grid vs Flexbox</title>
+    <link rel="stylesheet" href="matrix.css">
+</head>
+
+<body>
+
+    <div class="comparativo">
+        <!-- Coluna GRID -->
+        <div class="coluna">
+            <h2>CSS GRID</h2>
+
+            <h3>1️⃣ Layout básico com linhas e colunas</h3>
+            <p>Organização bidimensional, controle total de linhas e colunas.</p>
+            <div class="grid-demo grid-basico">
+                <div class="item">Alisson de Lima</div>
+                <div class="item">Ana Beatriz Diniz</div>
+                <div class="item">Danilo Pereira</div>
+                <div class="item">Eivilla Vitória</div>
+                <div class="item">Gabriel Andrade</div>
+                <div class="item">Isaac Viana</div>
+                <div class="item">João Xavier</div>
+                <div class="item">Kemelly de Almeida</div>
+                <div class="item">Lucas Aliberti</div>
+                <div class="item">Marcos Cruz</div>
+            </div>
+
+            <h3>2️⃣ Layout com áreas nomeadas</h3>
+            <p>Controle preciso usando <code>grid-template-areas</code>.</p>
+            <div class="grid-demo grid-areas">
+                <div class="item">Maria Santana</div>
+                <div class="item">Nathyele Martins</div>
+                <div class="item">Noemy Carregosa</div>
+                <div class="item">Pedro Bernardinho</div>
+                <div class="item">Pedro da conceição</div>
+                <div class="item">Sâmylla Cauane</div>
+                <div class="item">Sofya Nepomuceno</div>
+                <div class="item">Tatiely Cerqueira</div>
+                <div class="item">Vitor Clemente</div>
+                <div class="item">Wagner Kauan</div>
+            </div>
+
+            <h3>3️⃣ Item ocupando várias colunas</h3>
+            <p>Uso de <code>grid-column: span</code> para criar destaques.</p>
+            <div class="grid-demo grid-span">
+                <div class="item">Alisson de Lima</div>
+                <div class="item">Ana Beatriz Diniz</div>
+                <div class="item">Danilo Pereira</div>
+                <div class="item">Eivilla Vitória</div>
+                <div class="item">Gabriel Andrade</div>
+                <div class="item">Isaac Viana</div>
+                <div class="item">João Xavier</div>
+                <div class="item">Kemelly de Almeida</div>
+                <div class="item">Lucas Aliberti</div>
+                <div class="item">Marcos Cruz</div>
+                <div class="item">Maria Santana</div>
+                <div class="item">Nathyele Martins</div>
+                <div class="item">Noemy Carregosa</div>
+                <div class="item">Pedro Bernardinho</div>
+                <div class="item">Pedro da conceição</div>
+                <div class="item">Sâmylla Cauane</div>
+                <div class="item">Sofya Nepomuceno</div>
+                <div class="item">Tatiely Cerqueira</div>
+                <div class="item">Vitor Clemente</div>
+                <div class="item">Wagner Kauan</div>
+            </div>
+        </div>
+
+        <!-- Coluna FLEXBOX -->
+        <div class="coluna">
+            <h2>CSS FLEXBOX</h2>
+
+            <h3>1️⃣ Layout básico flexível</h3>
+            <p>Organiza no eixo principal, adaptando o espaço disponível.</p>
+            <div class="flex-demo flex-basico">
+                <div class="item">Alisson de Lima</div>
+                <div class="item">Ana Beatriz Diniz</div>
+                <div class="item">Danilo Pereira</div>
+                <div class="item">Eivilla Vitória</div>
+                <div class="item">Gabriel Andrade</div>
+                <div class="item">Isaac Viana</div>
+                <div class="item">João Xavier</div>
+                <div class="item">Kemelly de Almeida</div>
+                <div class="item">Lucas Aliberti</div>
+                <div class="item">Marcos Cruz</div>
+            </div>
+
+            <h3>2️⃣ Diferentes alinhamentos</h3>
+            <p>Uso de <code>justify-content</code> para espaçamento no eixo principal.</p>
+            <div class="flex-demo flex-justify">
+                <div class="item">Maria Santana</div>
+                <div class="item">Nathyele Martins</div>
+                <div class="item">Noemy Carregosa</div>
+                <div class="item">Pedro Bernardinho</div>
+                <div class="item">Pedro da conceição</div>
+                <div class="item">Sâmylla Cauane</div>
+                <div class="item">Sofya Nepomuceno</div>
+                <div class="item">Tatiely Cerqueira</div>
+                <div class="item">Vitor Clemente</div>
+                <div class="item">Wagner Kauan</div>
+            </div>
+
+            <h3>3️⃣ Alterando a ordem dos elementos</h3>
+            <p>Propriedade <code>order</code> para reorganizar visualmente.</p>
+            <div id="nome-dos-alunos" class="flex-demo flex-order">
+                <div class="item">Alisson de Lima</div>
+                <div class="item">Ana Beatriz Diniz</div>
+                <div class="item">Danilo Pereira</div>
+                <div class="item">Eivilla Vitória</div>
+                <div class="item">Gabriel Andrade</div>
+                <div class="item">Isaac Viana</div>
+                <div class="item">João Xavier</div>
+                <div class="item">Kemelly de Almeida</div>
+                <div class="item">Lucas Aliberti</div>
+                <div class="item">Marcos Cruz</div>
+                <div class="item">Maria Santana</div>
+                <div class="item">Nathyele Martins</div>
+                <div class="item">Noemy Carregosa</div>
+                <div class="item">Pedro Bernardinho</div>
+                <div class="item">Pedro da conceição</div>
+                <div class="item">Sâmylla Cauane</div>
+                <div class="item">Sofya Nepomuceno</div>
+                <div class="item">Tatiely Cerqueira</div>
+                <div class="item">Vitor Clemente</div>
+                <div class="item">Wagner Kauan</div>
+            </div>
+        </div>
+    </div>
+
+</body>
+
+<script>
+
+// const nomeDosAlunosDiv = document.querySelector('#nome-dos-alunos');
+// const nomes = [
+//   "Alisson de Lima",
+//   "Ana Beatriz Diniz",
+//   "Danilo Pereira",
+//   "Eivilla Vitória",
+//   "Gabriel Andrade",
+//   "Isaac Viana",
+//   "João Xavier",
+//   "Kemelly de Almeida",
+//   "Lucas Aliberti",
+//   "Marcos Cruz",
+//   "Maria Santana",
+//   "Nathyele Martins",
+//   "Noemy Carregosa",
+//   "Pedro Bernardinho",
+//   "Pedro da conceição",
+//   "Sâmylla Cauane",
+//   "Sofya Nepomuceno",
+//   "Tatiely Cerqueira",
+//   "Vitor Clemente",
+//   "Wagner Kauan"
+// ];
+
+// nomes.forEach(nome => {
+//   const div = document.createElement('div');
+//   div.textContent = nome;
+//   div.className = 'item';
+//   nomeDosAlunosDiv.appendChild(div);
+// });
+
+
+
+</script>
+</html>
